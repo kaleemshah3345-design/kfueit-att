@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Attendance Verification</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    margin:0;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    padding:15px 0;
+}
+.header img{
+    height:70px;
+}
+.header-text{
+    text-align:left;
+}
+.header-text h1{
+    margin:0;
+    font-size:26px;
+    color:#1b3a6b;
+}
+.header-text span{
+    font-size:13px;
+    color:#555;
+}
+
+/* MAIN CARD */
+.main-box{
+    max-width:950px;
+    margin:10px auto;
+    border:2px solid #2ecc71;
+    border-radius:4px;
+}
+
+/* STUDENT NAME BAR */
+.student-name{
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+/* STUDENT INFO */
+.student-info{
+    padding:15px;
+}
+.photo-box{
+    width:200px;
+}
+.photo-box img{
+    width:100%;
+    border:1px solid #ccc;
+}
+.info-text{
+    margin-top:10px;
+    font-size:14px;
+}
+.info-text div{
+    padding:6px 0;
+    border-bottom:1px solid #eee;
+}
+
+/* COURSE TABLE */
+.courses{
+    max-width:950px;
+    margin:20px auto;
+}
+.courses h3{
+    margin:0 0 8px 0;
+    font-size:15px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+}
+th{
+    background:#0aa35c;
+    color:#fff;
+    padding:8px;
+    text-align:left;
+}
+td{
+    border:1px solid #ddd;
+    padding:8px;
+}
+tr:nth-child(even){
+    background:#f3f3f3;
+}
+.att{
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/University_emblem.svg/256px-University_emblem.svg.png">
+    <div class="header-text">
+        <h1>Khwaja Fareed UEIT</h1>
+        <span>Rahim Yar Khan</span>
+    </div>
+</div>
+
+<!-- STUDENT CARD -->
+<div class="main-box">
+    <div class="student-name">NOMAN SABIR</div>
+
+    <div class="student-info">
+        <div class="photo-box">
+            <img src="https://via.placeholder.com/200x220.png?text=Student+Photo">
+        </div>
+
+        <div class="info-text">
+            <div><strong>Reg No:</strong> HESC24111179</div>
+            <div><strong>Father Name:</strong> SABIR HUSSAIN</div>
+            <div><strong>Program:</strong> BS Medical Imaging Technology</div>
+        </div>
+    </div>
+</div>
+
+<!-- COURSES -->
+<div class="courses">
+<h3>Courses List</h3>
+<table>
+<tr>
+    <th>Course Code</th>
+    <th>Course Name</th>
+    <th>Credit Hours</th>
+    <th>Sections</th>
+    <th>Attendance %</th>
+</tr>
+
+<tr><td>MITE-2111</td><td>Radiological and Cross-sectional Anatomy I</td><td>2</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>MITE-2211</td><td>Radiological and Cross-Sectional Anatomy I Lab</td><td>1</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>HSPA-3111</td><td>General Pathology I</td><td>2</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>HSPA-3211</td><td>General Pathology I Lab</td><td>1</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>HSPH-2111</td><td>General Pharmacology I</td><td>3</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>HSBC-1111</td><td>Medical Biochemistry I</td><td>2</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>HSBC-1211</td><td>Medical Biochemistry I Lab</td><td>1</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>QURN-1122</td><td>Fahm-e-Quran</td><td>0</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+<tr><td>MATH-1107</td><td>Quantitative Reasoning-II</td><td>3</td><td>BS-MIT-3C</td><td class="att">100</td></tr>
+
+</table>
+</div>
+
+</body>
+</html>
